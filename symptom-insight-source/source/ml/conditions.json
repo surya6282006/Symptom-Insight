@@ -1,0 +1,909 @@
+{
+ "S": {
+  "fever": "Fever",
+  "hfever": "High fever, 39\u00b0C+",
+  "chills": "Chills",
+  "cough": "Cough",
+  "sore": "Sore throat",
+  "runny": "Runny nose",
+  "sneeze": "Sneezing",
+  "itchy": "Itchy eyes, nose",
+  "breath": "Breathless",
+  "chest": "Chest pain",
+  "head": "Headache",
+  "ache": "Body ache",
+  "fatigue": "Tiredness",
+  "nausea": "Nausea",
+  "vomit": "Vomiting",
+  "diar": "Loose motion",
+  "abd": "Stomach pain",
+  "rash": "Skin rash",
+  "joint": "Joint pain",
+  "smell": "No smell or taste",
+  "light": "Light hurts eyes",
+  "urine": "Burning urine",
+  "eyepain": "Pain behind eyes",
+  "appetite": "No appetite",
+  "sweat": "Heavy sweating",
+  "pale": "Dizzy, pale skin",
+  "earpain": "Ear pain",
+  "palpit": "Racing heart",
+  "heartburn": "Acidity",
+  "bloating": "Gas, bloating",
+  "constip": "Constipation",
+  "insomnia": "Can't sleep",
+  "anxiety": "Anxiety, restless",
+  "backpain": "Back pain",
+  "redeye": "Red, watery eyes",
+  "eyedis": "Eye discharge",
+  "blur": "Blurred vision",
+  "skinitch": "Dry, itchy skin",
+  "jaundice": "Yellow eyes or skin",
+  "freq": "Frequent urine",
+  "thirst": "Very thirsty",
+  "darkurine": "Dark urine",
+  "ringpatch": "Ring-shaped itchy patch",
+  "toeitch": "Itchy, peeling toes",
+  "nailfung": "Thick, yellow, crumbly nails",
+  "foldrash": "Itchy rash in groin, skin folds",
+  "whitepatch": "White patches in mouth",
+  "scalpflake": "Dandruff, scaly scalp",
+  "nightsweat": "Night sweats",
+  "hoarse": "Hoarse voice",
+  "swallow": "Painful swallowing",
+  "congest": "Blocked nose",
+  "sinus": "Face, sinus pain",
+  "tinnitus": "Ringing in ears",
+  "wheeze": "Wheezing, tight chest",
+  "phlegm": "Cough with phlegm",
+  "bloodcough": "Coughing blood",
+  "swell": "Swollen feet, legs",
+  "bloodstool": "Blood in stool",
+  "weightloss": "Weight loss without trying",
+  "hunger": "Very hungry",
+  "poorheal": "Slow-healing wounds",
+  "tingle": "Numb, tingling",
+  "dizzy": "Spinning, vertigo",
+  "confuse": "Confused, fainting",
+  "weakside": "One-sided weakness, slurred speech",
+  "neckstiff": "Stiff neck",
+  "lowmood": "Low mood, sadness",
+  "hairloss": "Hair fall",
+  "acne": "Pimples, acne",
+  "blister": "Blisters",
+  "mouthulcer": "Mouth ulcers",
+  "toothache": "Toothache",
+  "neckpain": "Neck pain",
+  "legcramp": "Leg cramps",
+  "swolljoint": "Swollen joints",
+  "morningstiff": "Morning stiffness",
+  "period": "Painful periods",
+  "irregular": "Irregular periods",
+  "discharge": "Vaginal discharge",
+  "weightgain": "Unexplained weight gain",
+  "coldint": "Always feeling cold",
+  "heatint": "Cannot bear heat",
+  "tremor": "Shaky hands",
+  "glands": "Swollen neck glands",
+  "bloodurine": "Blood in urine",
+  "flank": "Side, flank pain"
+ },
+ "D": [
+  {
+   "n": "Common cold",
+   "s": {
+    "runny": 0.9,
+    "sneeze": 0.8,
+    "sore": 0.7,
+    "cough": 0.6,
+    "head": 0.3,
+    "fatigue": 0.3,
+    "fever": 0.2
+   },
+   "t": "Usually mild. Rest, fluids and warm drinks help; it clears in about a week.",
+   "v": 0
+  },
+  {
+   "n": "Influenza",
+   "s": {
+    "hfever": 0.8,
+    "fever": 0.6,
+    "ache": 0.8,
+    "chills": 0.7,
+    "fatigue": 0.7,
+    "cough": 0.6,
+    "head": 0.5,
+    "sore": 0.4
+   },
+   "t": "Rest, hydrate and watch your temperature. See a doctor if elderly, pregnant or chronically ill.",
+   "v": 1
+  },
+  {
+   "n": "COVID-19",
+   "s": {
+    "fever": 0.6,
+    "cough": 0.7,
+    "smell": 0.9,
+    "fatigue": 0.6,
+    "ache": 0.5,
+    "sore": 0.5,
+    "head": 0.4,
+    "breath": 0.5
+   },
+   "t": "Consider testing and avoid contact with others. Seek care if breathing gets difficult.",
+   "v": 1
+  },
+  {
+   "n": "Dengue",
+   "s": {
+    "hfever": 0.9,
+    "eyepain": 0.8,
+    "joint": 0.8,
+    "ache": 0.7,
+    "rash": 0.6,
+    "head": 0.6,
+    "nausea": 0.4,
+    "fatigue": 0.4,
+    "vomit": 0.3
+   },
+   "t": "Needs a blood test and medical review. Drink fluids; avoid aspirin or ibuprofen unless a doctor advises.",
+   "v": 2
+  },
+  {
+   "n": "Malaria",
+   "s": {
+    "hfever": 0.8,
+    "chills": 0.9,
+    "sweat": 0.8,
+    "head": 0.5,
+    "nausea": 0.4,
+    "vomit": 0.4,
+    "ache": 0.5,
+    "fatigue": 0.5,
+    "pale": 0.3
+   },
+   "t": "Fever with chills in a malaria-prone area needs a prompt blood test.",
+   "v": 2
+  },
+  {
+   "n": "Typhoid",
+   "s": {
+    "fever": 0.8,
+    "abd": 0.7,
+    "appetite": 0.7,
+    "head": 0.5,
+    "fatigue": 0.6,
+    "diar": 0.4,
+    "rash": 0.3,
+    "nausea": 0.3
+   },
+   "t": "A long fever with stomach pain needs a doctor and a blood culture. Drink only safe water.",
+   "v": 2
+  },
+  {
+   "n": "Gastroenteritis",
+   "s": {
+    "diar": 0.9,
+    "vomit": 0.8,
+    "nausea": 0.8,
+    "abd": 0.8,
+    "fever": 0.4,
+    "fatigue": 0.4,
+    "appetite": 0.4
+   },
+   "t": "Sip oral rehydration solution often. See a doctor for blood in stool or symptoms over 2 days.",
+   "v": 1
+  },
+  {
+   "n": "Migraine",
+   "s": {
+    "head": 0.95,
+    "light": 0.9,
+    "nausea": 0.6,
+    "vomit": 0.4,
+    "pale": 0.2
+   },
+   "t": "Rest in a dark, quiet room and hydrate. Frequent migraines deserve a neurologist's review.",
+   "v": 0
+  },
+  {
+   "n": "Allergic rhinitis",
+   "s": {
+    "sneeze": 0.9,
+    "itchy": 0.9,
+    "runny": 0.7,
+    "cough": 0.3,
+    "head": 0.2
+   },
+   "t": "Avoid triggers such as dust and pollen. A pharmacist can suggest antihistamines.",
+   "v": 0
+  },
+  {
+   "n": "Pneumonia",
+   "s": {
+    "cough": 0.8,
+    "breath": 0.8,
+    "chest": 0.7,
+    "hfever": 0.6,
+    "chills": 0.5,
+    "fatigue": 0.5,
+    "sweat": 0.3
+   },
+   "t": "Cough with breathlessness or chest pain should be assessed soon; a chest X-ray is usually needed.",
+   "v": 2
+  },
+  {
+   "n": "Urinary tract infection",
+   "s": {
+    "urine": 0.95,
+    "freq": 0.6,
+    "abd": 0.5,
+    "fever": 0.3,
+    "darkurine": 0.2,
+    "pale": 0.1,
+    "fatigue": 0.2
+   },
+   "t": "Drink water and see a doctor; a urine test confirms it and antibiotics are often needed.",
+   "v": 1
+  },
+  {
+   "n": "Anemia",
+   "s": {
+    "fatigue": 0.8,
+    "pale": 0.9,
+    "breath": 0.4,
+    "head": 0.4,
+    "chest": 0.2
+   },
+   "t": "A blood test confirms it. Find the cause with a doctor before taking iron supplements.",
+   "v": 1
+  },
+  {
+   "n": "Conjunctivitis (pink eye)",
+   "s": {
+    "redeye": 0.9,
+    "eyedis": 0.8,
+    "itchy": 0.5,
+    "light": 0.3,
+    "eyepain": 0.3
+   },
+   "t": "Wash hands often and avoid touching or sharing items. See a doctor if it lasts over 2 days or vision changes.",
+   "v": 0
+  },
+  {
+   "n": "Acid reflux (GERD)",
+   "s": {
+    "heartburn": 0.95,
+    "bloating": 0.6,
+    "nausea": 0.4,
+    "abd": 0.4,
+    "sore": 0.3,
+    "chest": 0.3
+   },
+   "t": "Eat smaller meals, avoid spicy food and lying down right after eating. Chest pain spreading to the arm or jaw needs emergency care.",
+   "v": 1
+  },
+  {
+   "n": "Hepatitis / jaundice",
+   "s": {
+    "jaundice": 0.95,
+    "darkurine": 0.8,
+    "fatigue": 0.6,
+    "appetite": 0.6,
+    "nausea": 0.5,
+    "abd": 0.4,
+    "fever": 0.3
+   },
+   "t": "Yellow skin or eyes with dark urine need a doctor and liver blood tests soon. Avoid alcohol and unprescribed medicines.",
+   "v": 2
+  },
+  {
+   "n": "Possible diabetes",
+   "s": {
+    "thirst": 0.9,
+    "freq": 0.9,
+    "blur": 0.7,
+    "fatigue": 0.5,
+    "appetite": 0.2
+   },
+   "t": "A fasting blood sugar test confirms it. See a doctor; early treatment prevents complications.",
+   "v": 1
+  },
+  {
+   "n": "Eczema / skin allergy",
+   "s": {
+    "skinitch": 0.95,
+    "rash": 0.7,
+    "itchy": 0.2
+   },
+   "t": "Moisturize often and avoid harsh soaps and known triggers. A dermatologist can advise creams if it persists.",
+   "v": 0
+  },
+  {
+   "n": "Ear infection",
+   "s": {
+    "earpain": 0.95,
+    "fever": 0.4,
+    "head": 0.3,
+    "sore": 0.3
+   },
+   "t": "Ear pain with fever needs a doctor's check, especially in children. Keep the ear dry and do not insert anything.",
+   "v": 1
+  },
+  {
+   "n": "Anxiety / stress",
+   "s": {
+    "anxiety": 0.9,
+    "insomnia": 0.7,
+    "palpit": 0.7,
+    "breath": 0.3,
+    "chest": 0.3,
+    "fatigue": 0.4,
+    "sweat": 0.3
+   },
+   "t": "Try slow breathing, regular sleep and exercise. Talk to a counsellor or doctor if it affects daily life.",
+   "v": 0
+  },
+  {
+   "n": "High blood pressure",
+   "s": {
+    "head": 0.5,
+    "pale": 0.4,
+    "palpit": 0.5,
+    "blur": 0.4,
+    "chest": 0.3
+   },
+   "t": "Symptoms are often absent, so get your blood pressure measured. Severe headache with chest pain or confusion is an emergency.",
+   "v": 1
+  },
+  {
+   "n": "Constipation / IBS",
+   "s": {
+    "constip": 0.95,
+    "bloating": 0.7,
+    "abd": 0.6
+   },
+   "t": "Drink water, eat more fibre and stay active. See a doctor for blood in stool or if it lasts over 2 weeks.",
+   "v": 0
+  },
+  {
+   "n": "Back pain / muscle strain",
+   "s": {
+    "backpain": 0.95,
+    "ache": 0.5,
+    "joint": 0.3
+   },
+   "t": "Stay gently active, avoid heavy lifting and use a heat pack. Leg numbness, or fever with back pain, needs a doctor.",
+   "v": 0
+  },
+  {
+   "n": "Ringworm (fungal skin infection)",
+   "s": {
+    "ringpatch": 0.95,
+    "skinitch": 0.6,
+    "rash": 0.5,
+    "foldrash": 0.3,
+    "scalpflake": 0.2
+   },
+   "t": "Keep the skin clean and dry and use an antifungal cream (see the care section). Avoid steroid creams on it, and see a doctor if it spreads or lasts over 2 weeks.",
+   "v": 0
+  },
+  {
+   "n": "Athlete's foot",
+   "s": {
+    "toeitch": 0.95,
+    "skinitch": 0.5,
+    "rash": 0.3
+   },
+   "t": "Dry between the toes well, wear clean cotton socks and use an antifungal cream for 2 to 4 weeks.",
+   "v": 0
+  },
+  {
+   "n": "Fungal nail infection",
+   "s": {
+    "nailfung": 0.95,
+    "toeitch": 0.3
+   },
+   "t": "Nail infections clear slowly. A doctor can confirm it and advise nail lacquer or tablets.",
+   "v": 0
+  },
+  {
+   "n": "Yeast (candida) infection",
+   "s": {
+    "whitepatch": 0.8,
+    "foldrash": 0.8,
+    "skinitch": 0.4,
+    "thirst": 0.2
+   },
+   "t": "Keep skin folds dry and the mouth clean. Frequent yeast infections can point to high blood sugar, so ask for a sugar test.",
+   "v": 1
+  },
+  {
+   "n": "Scalp ringworm (tinea capitis)",
+   "s": {
+    "scalpflake": 0.95,
+    "skinitch": 0.4,
+    "ringpatch": 0.4
+   },
+   "t": "This usually needs antifungal tablets from a doctor. Do not share combs or caps.",
+   "v": 1
+  },
+  {
+   "n": "Sinusitis",
+   "s": {
+    "congest": 0.9,
+    "sinus": 0.9,
+    "head": 0.6,
+    "runny": 0.6,
+    "cough": 0.4,
+    "fever": 0.3,
+    "smell": 0.3
+   },
+   "t": "Steam, fluids and rest usually help. See a doctor if it lasts over 10 days or you have high fever or swelling around the eyes.",
+   "v": 0
+  },
+  {
+   "n": "Tonsillitis / strep throat",
+   "s": {
+    "sore": 0.95,
+    "swallow": 0.9,
+    "hoarse": 0.4,
+    "hfever": 0.6,
+    "glands": 0.6,
+    "head": 0.4,
+    "fatigue": 0.3
+   },
+   "t": "A painful throat with fever may need a doctor, since some cases are bacterial and need antibiotics.",
+   "v": 1
+  },
+  {
+   "n": "Bronchitis",
+   "s": {
+    "cough": 0.9,
+    "phlegm": 0.85,
+    "hoarse": 0.3,
+    "wheeze": 0.4,
+    "fatigue": 0.4,
+    "chest": 0.3,
+    "fever": 0.3,
+    "sore": 0.3
+   },
+   "t": "Mostly viral. Fluids and rest help. See a doctor if the cough lasts over 3 weeks or you are breathless.",
+   "v": 1
+  },
+  {
+   "n": "Asthma",
+   "s": {
+    "wheeze": 0.95,
+    "breath": 0.8,
+    "cough": 0.6,
+    "chest": 0.5
+   },
+   "t": "Avoid triggers and use the reliever inhaler your doctor gave you. Severe breathlessness is an emergency.",
+   "v": 1
+  },
+  {
+   "n": "Tuberculosis (TB)",
+   "s": {
+    "cough": 0.8,
+    "bloodcough": 0.5,
+    "nightsweat": 0.7,
+    "weightloss": 0.7,
+    "fever": 0.5,
+    "fatigue": 0.5,
+    "appetite": 0.4,
+    "chest": 0.3
+   },
+   "t": "A cough over 2 weeks with weight loss and night sweats needs a sputum test and chest X-ray. TB is curable with a full course.",
+   "v": 2
+  },
+  {
+   "n": "Chickenpox",
+   "s": {
+    "blister": 0.9,
+    "rash": 0.8,
+    "skinitch": 0.7,
+    "fever": 0.6,
+    "fatigue": 0.4,
+    "head": 0.3,
+    "appetite": 0.3
+   },
+   "t": "Rest, avoid scratching and stay away from pregnant women and newborns. See a doctor for high fever or breathing trouble.",
+   "v": 1
+  },
+  {
+   "n": "Measles",
+   "s": {
+    "rash": 0.85,
+    "hfever": 0.7,
+    "cough": 0.6,
+    "runny": 0.5,
+    "redeye": 0.6,
+    "light": 0.3,
+    "fatigue": 0.3
+   },
+   "t": "Needs a doctor's review because of possible complications. Keep the person at home and well hydrated.",
+   "v": 2
+  },
+  {
+   "n": "Chikungunya",
+   "s": {
+    "hfever": 0.85,
+    "joint": 0.95,
+    "swolljoint": 0.6,
+    "rash": 0.5,
+    "ache": 0.6,
+    "head": 0.5,
+    "fatigue": 0.5
+   },
+   "t": "Fever with severe joint pain needs a blood test. Avoid aspirin and ibuprofen until dengue is ruled out.",
+   "v": 2
+  },
+  {
+   "n": "Kidney stone",
+   "s": {
+    "flank": 0.95,
+    "bloodurine": 0.6,
+    "nausea": 0.6,
+    "vomit": 0.5,
+    "abd": 0.5,
+    "urine": 0.4,
+    "freq": 0.4
+   },
+   "t": "Severe side pain needs a doctor and an ultrasound. Drink plenty of water. Fever with pain is urgent.",
+   "v": 2
+  },
+  {
+   "n": "Gastritis / peptic ulcer",
+   "s": {
+    "abd": 0.85,
+    "heartburn": 0.7,
+    "nausea": 0.6,
+    "bloating": 0.6,
+    "appetite": 0.5,
+    "vomit": 0.3,
+    "bloodstool": 0.2
+   },
+   "t": "Eat small meals and avoid spicy food, alcohol and painkillers. Black stools or vomiting blood are an emergency.",
+   "v": 1
+  },
+  {
+   "n": "Food poisoning",
+   "s": {
+    "vomit": 0.9,
+    "diar": 0.9,
+    "abd": 0.8,
+    "nausea": 0.8,
+    "fever": 0.4,
+    "chills": 0.3
+   },
+   "t": "Sip ORS often and eat bland food. See a doctor for dehydration, blood in stool or symptoms beyond 2 days.",
+   "v": 1
+  },
+  {
+   "n": "Appendicitis",
+   "s": {
+    "abd": 0.95,
+    "nausea": 0.6,
+    "vomit": 0.5,
+    "fever": 0.5,
+    "appetite": 0.7,
+    "constip": 0.2
+   },
+   "t": "Belly pain moving to the lower right, with fever or vomiting, is an emergency. Do not eat or take painkillers; go to hospital.",
+   "v": 2
+  },
+  {
+   "n": "Piles (hemorrhoids)",
+   "s": {
+    "bloodstool": 0.85,
+    "constip": 0.7,
+    "abd": 0.2
+   },
+   "t": "More fibre and water help. Any bleeding in stool should be checked by a doctor.",
+   "v": 1
+  },
+  {
+   "n": "Hypothyroidism (low thyroid)",
+   "s": {
+    "fatigue": 0.8,
+    "weightgain": 0.85,
+    "coldint": 0.85,
+    "constip": 0.5,
+    "hairloss": 0.5,
+    "lowmood": 0.4,
+    "skinitch": 0.4
+   },
+   "t": "A TSH blood test confirms it. Thyroid tablets are prescription-only and work well.",
+   "v": 1
+  },
+  {
+   "n": "Hyperthyroidism (high thyroid)",
+   "s": {
+    "weightloss": 0.85,
+    "heatint": 0.85,
+    "tremor": 0.8,
+    "palpit": 0.7,
+    "sweat": 0.6,
+    "anxiety": 0.4,
+    "insomnia": 0.4,
+    "fatigue": 0.3
+   },
+   "t": "Thyroid blood tests are needed. See a doctor soon; treatment is effective.",
+   "v": 1
+  },
+  {
+   "n": "PCOS (hormonal imbalance)",
+   "s": {
+    "irregular": 0.95,
+    "acne": 0.7,
+    "hairloss": 0.5,
+    "weightgain": 0.6
+   },
+   "t": "Irregular periods with acne or weight gain are worth a gynaecologist visit. Exercise and weight control help.",
+   "v": 1
+  },
+  {
+   "n": "Period pain (dysmenorrhea)",
+   "s": {
+    "period": 0.95,
+    "abd": 0.6,
+    "backpain": 0.5,
+    "nausea": 0.3,
+    "head": 0.3,
+    "fatigue": 0.3
+   },
+   "t": "Heat, rest and gentle exercise help. See a doctor if pain stops your daily life or is new after age 25.",
+   "v": 0
+  },
+  {
+   "n": "Vaginal infection",
+   "s": {
+    "discharge": 0.95,
+    "skinitch": 0.6,
+    "urine": 0.4,
+    "abd": 0.2
+   },
+   "t": "See a doctor or pharmacist before using any cream. Keep the area clean and dry and wear cotton.",
+   "v": 1
+  },
+  {
+   "n": "Vertigo (spinning dizziness)",
+   "s": {
+    "dizzy": 0.95,
+    "nausea": 0.6,
+    "vomit": 0.3,
+    "tinnitus": 0.3,
+    "pale": 0.2
+   },
+   "t": "Sit down when it starts and move slowly. See a doctor if it is new or comes with weakness or trouble speaking.",
+   "v": 0
+  },
+  {
+   "n": "Stroke warning",
+   "s": {
+    "weakside": 0.95,
+    "confuse": 0.6,
+    "head": 0.5,
+    "blur": 0.4,
+    "dizzy": 0.4,
+    "tingle": 0.5
+   },
+   "t": "One-sided weakness, a drooping face or slurred speech is an emergency. Call 108 now.",
+   "v": 2
+  },
+  {
+   "n": "Meningitis warning",
+   "s": {
+    "neckstiff": 0.95,
+    "hfever": 0.8,
+    "head": 0.8,
+    "light": 0.7,
+    "vomit": 0.5,
+    "confuse": 0.5
+   },
+   "t": "Fever with a stiff neck and severe headache is an emergency. Go to a hospital now.",
+   "v": 2
+  },
+  {
+   "n": "Depression",
+   "s": {
+    "lowmood": 0.95,
+    "fatigue": 0.7,
+    "insomnia": 0.6,
+    "appetite": 0.5,
+    "anxiety": 0.4,
+    "head": 0.2
+   },
+   "t": "Talk to someone you trust and see a doctor or counsellor. Help is available and treatment works.",
+   "v": 1
+  },
+  {
+   "n": "Low blood sugar",
+   "s": {
+    "hunger": 0.8,
+    "sweat": 0.7,
+    "tremor": 0.6,
+    "dizzy": 0.5,
+    "palpit": 0.5,
+    "head": 0.4,
+    "anxiety": 0.3
+   },
+   "t": "Take fast sugar such as glucose tablets or juice, then recheck in 15 minutes. See a doctor if it happens often.",
+   "v": 1
+  },
+  {
+   "n": "Diabetes complications",
+   "s": {
+    "tingle": 0.9,
+    "poorheal": 0.8,
+    "thirst": 0.6,
+    "blur": 0.5,
+    "freq": 0.5
+   },
+   "t": "Numb feet, wounds that do not heal or blurred vision need a doctor and a sugar test soon.",
+   "v": 1
+  },
+  {
+   "n": "Arthritis",
+   "s": {
+    "swolljoint": 0.8,
+    "morningstiff": 0.9,
+    "joint": 0.9,
+    "fatigue": 0.4,
+    "ache": 0.3
+   },
+   "t": "Joint swelling with morning stiffness needs a doctor and blood tests. Early treatment protects the joints.",
+   "v": 1
+  },
+  {
+   "n": "Gout",
+   "s": {
+    "joint": 0.95,
+    "swolljoint": 0.8,
+    "fever": 0.3
+   },
+   "t": "A hot, swollen, very painful joint (often the big toe) needs a uric acid test. Cut alcohol and red meat.",
+   "v": 1
+  },
+  {
+   "n": "Neck pain / spondylosis",
+   "s": {
+    "neckpain": 0.95,
+    "tingle": 0.4,
+    "head": 0.4,
+    "ache": 0.3,
+    "dizzy": 0.3
+   },
+   "t": "Gentle stretches and good posture help. See a doctor for arm numbness or weakness.",
+   "v": 0
+  },
+  {
+   "n": "Dental problem",
+   "s": {
+    "toothache": 0.95,
+    "head": 0.3,
+    "fever": 0.3,
+    "swallow": 0.2
+   },
+   "t": "See a dentist soon. Facial swelling or fever with tooth pain needs urgent care.",
+   "v": 0
+  },
+  {
+   "n": "Mouth ulcers",
+   "s": {
+    "mouthulcer": 0.95,
+    "swallow": 0.4,
+    "appetite": 0.2,
+    "whitepatch": 0.2
+   },
+   "t": "Rinse with warm salt water and avoid spicy food. See a doctor if they last over 3 weeks.",
+   "v": 0
+  },
+  {
+   "n": "Acne",
+   "s": {
+    "acne": 0.95,
+    "skinitch": 0.2
+   },
+   "t": "Wash gently twice a day and do not squeeze pimples. A dermatologist can help with deep or scarring acne.",
+   "v": 0
+  },
+  {
+   "n": "Hair fall",
+   "s": {
+    "hairloss": 0.95,
+    "scalpflake": 0.3,
+    "fatigue": 0.2
+   },
+   "t": "Check diet, stress, thyroid and iron. See a doctor if loss is sudden or patchy.",
+   "v": 0
+  },
+  {
+   "n": "Heart attack warning",
+   "s": {
+    "chest": 0.9,
+    "breath": 0.6,
+    "sweat": 0.6,
+    "nausea": 0.4,
+    "palpit": 0.3,
+    "pale": 0.3,
+    "dizzy": 0.3
+   },
+   "t": "Chest pain with sweating or pain spreading to the arm or jaw is an emergency. Call 108 now.",
+   "v": 2
+  },
+  {
+   "n": "Fluid retention (swollen feet)",
+   "s": {
+    "swell": 0.9,
+    "breath": 0.5,
+    "fatigue": 0.5
+   },
+   "t": "Raise your feet and cut salt. See a doctor the same day if breathless, since heart, kidney or liver causes are possible.",
+   "v": 2
+  },
+  {
+   "n": "Scabies",
+   "s": {
+    "skinitch": 0.95,
+    "rash": 0.7
+   },
+   "t": "Intense itching, worse at night, that spreads in the family. A pharmacist or doctor can give a cream to apply from neck to toe.",
+   "v": 0
+  },
+  {
+   "n": "Dehydration / heat exhaustion",
+   "s": {
+    "dizzy": 0.7,
+    "head": 0.6,
+    "thirst": 0.7,
+    "fatigue": 0.6,
+    "darkurine": 0.5,
+    "hfever": 0.5,
+    "pale": 0.4,
+    "confuse": 0.3
+   },
+   "t": "Rest in the shade and sip ORS often. Confusion or a very high temperature is an emergency.",
+   "v": 1
+  },
+  {
+   "n": "Vitamin B12 / D deficiency",
+   "s": {
+    "fatigue": 0.7,
+    "tingle": 0.6,
+    "ache": 0.5,
+    "legcramp": 0.5,
+    "hairloss": 0.3,
+    "lowmood": 0.3,
+    "pale": 0.3
+   },
+   "t": "A blood test confirms it. Take supplements only as a doctor advises.",
+   "v": 0
+  },
+  {
+   "n": "Tension headache",
+   "s": {
+    "head": 0.9,
+    "neckpain": 0.6,
+    "anxiety": 0.4,
+    "insomnia": 0.3,
+    "ache": 0.3
+   },
+   "t": "Rest, water and neck stretches help. See a doctor if it keeps returning or is suddenly severe.",
+   "v": 0
+  },
+  {
+   "n": "Insomnia (sleep trouble)",
+   "s": {
+    "insomnia": 0.95,
+    "fatigue": 0.6,
+    "anxiety": 0.4,
+    "lowmood": 0.3,
+    "head": 0.3
+   },
+   "t": "Keep fixed sleep times and avoid screens and caffeine at night. See a doctor if it lasts over 3 weeks.",
+   "v": 0
+  }
+ ]
+}
